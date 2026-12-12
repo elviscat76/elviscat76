@@ -1,5 +1,4 @@
 ## Hi there 👋
-- 🌱 I’m currently learning how to use GitHub
 - 🌱 I'm a PhD student in Economics
 
 <!--
