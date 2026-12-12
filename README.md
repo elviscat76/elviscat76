@@ -1,5 +1,5 @@
 ## Hi there 👋
-- 🌱 I'm a PhD student in Economics
+- 🌱 I'm a PhD Candidate in Economics
 
 <!--
 **elviscat76/elviscat76** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
